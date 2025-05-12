@@ -6,12 +6,12 @@ A Solana smart contract (Anchor program) that lets holders of the [$PERCOLATOR](
 
 The Percolator token has a fixed supply of ~989,290,880 — no minting, no inflation. Instead of emissions-based staking, token holders earn utility by locking: lock your tokens, qualify for a fee discount tier, and pay less when trading on the protocol.
 
-## Fee Discount Tiers
+## Fee Discount Tiers 
 
 | Tier | Min Lock Amount | Trading Fee Discount |
 |------|----------------|---------------------|
 | None | < 500,000 | 0% |
-| Bronze | 500,000 | 10% off |
+| Bronze | 500,000 | 10% off | 
 | Silver | 1,000,000 | 20% off |
 | Gold | 5,000,000 | 30% off |
 
